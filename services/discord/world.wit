@@ -1,0 +1,33 @@
+package wpbs-services:discord@0.1.0;
+
+/// Provides Discord events.
+@since(version = 0.1.0)
+world event {
+    @since(version = 0.1.0)
+    import events;
+    @since(version = 0.1.0)
+    export event-handler;
+}
+
+/// Provides Discord requests.
+@since(version = 0.1.0)
+world request {
+    @since(version = 0.1.0)
+    import requests;
+}
+
+/// Provides Discord interactions.
+@since(version = 0.1.0)
+world interaction {
+    @since(version = 0.1.0)
+    import interactions;
+    @since(version = 0.1.0)
+    export interaction-handler;
+}
+
+/// Provides Discord voice channels.
+@since(version = 0.1.0)
+world voice {
+    @since(version = 0.1.0)
+    import voice-channels;
+}
